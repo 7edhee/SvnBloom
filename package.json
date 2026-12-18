@@ -1,0 +1,31 @@
+{
+  "name": "react-example",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "vite build",
+    "start": "node server.js",
+    "preview": "vite preview",
+    "clean": "rm -rf dist",
+    "lint": "node --input-type=module -e \"import esbuild from 'esbuild'; import fs from 'fs'; import path from 'path'; const walk = d => fs.readdirSync(d, {withFileTypes:true}).flatMap(e => e.isDirectory() ? (['node_modules','dist','.git'].includes(e.name) ? [] : walk(path.join(d,e.name))) : (/\\.(js|jsx)$/.test(e.name) ? [path.join(d,e.name)] : [])); for (const f of walk('.')) { esbuild.transformSync(fs.readFileSync(f,'utf8'), { loader: f.endsWith('.jsx') ? 'jsx' : 'js', sourcefile: f }); } console.log('JS/JSX syntax check passed');\""
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "three": "^0.187.0",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.3.3"
+  }
+}

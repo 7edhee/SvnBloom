@@ -1,0 +1,6 @@
+{
+  "name": "22,000 Times — Typographic 3D Flower",
+  "description": "An interactive 3D Three.js flower sculpted from 22,000 'I love you' phrases across 120 world languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
